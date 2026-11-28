@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+    <title>Travel Assistant India</title>
+    <link rel="stylesheet" href="libs/leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <header class="header">
+        <h2>Travel<span>Mate</span></h2>
+        <p>Your personal India travel assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Where do you want to explore?</h1>
+            <p>Discover places, plan journeys and explore India.</p>
+        </section>
+
+        <!-- =================================
+        TRIPURA DISTRICT MAP
+        ================================= -->
+
+        <section class="map-section">
+
+            <h2>Explore Tripura</h2>
+            <p>Select a district to discover its attractions.</p>
+            
+            <div id="tripuraMap"></div>
+
+        </section>
+        
+        <section class="search-box">
+            <input
+                type="text"
+                id="destination"
+                placeholder="Search places or destinations..."
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <section class="quick-options">
+            <h3>Explore by interest</h3>
+            <div class="categories">
+                <button>🏔️ Mountains</button>
+                <button>🌊 Waterfalls</button>
+                <button>🏛️ Historical</button>
+                <button>🌳 Nature</button>
+                <button>🏖️ Beaches</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h3>Discover India</h3>
+            <button id="showAllBtn">Show All Destinations</button>
+            <p id="destinationCount">Loading destinations...</p>
+            <div id="placeResults">
+                <p>Your destinations will appear here.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TravelMate · Explore beyond boundaries</p>
+    </footer>
+
+    <script src="libs/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./service-worker.js")
+                    .then(() => console.log("Service Worker registered"))
+                    .catch(error => console.error("Service Worker error:", error));
+            });
+        }
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Neermahal",
+        "state": "Tripura",
+        "district": "Sepahijala",
+        "category": "Historical",
+        "description": "A water palace located in Rudrasagar Lake.",
+        "latitude": 23.50693,
+        "longitude": 91.31561
+    },
+    {
+        "name": "Jampui Hills",
+        "state": "Tripura",
+        "district": "North Tripura",
+        "category": "Mountains",
+        "description": "A scenic hill region known for its landscapes and greenery.",
+        "latitude": 24.0318,
+        "longitude": 92.2704
+    },
+    {
+        "name": "Unakoti",
+        "state": "Tripura",
+        "district": "Unakoti",
+        "category": "Historical",
+        "description": "An archaeological site famous for its ancient rock carvings.",
+        "latitude": 24.3254,
+        "longitude": 92.0461
+    },
+    {
+        "name": "Dumboor Lake",
+        "state": "Tripura",
+        "district": "Dhalai",
+        "category": "Nature",
+        "description": "A scenic lake surrounded by green landscapes.",
+        "latitude": 23.4386,
+        "longitude": 91.7466
+    },
+    {
+        "name": "Sepahijala Wildlife Sanctuary",
+        "state": "Tripura",
+        "district": "Sepahijala",
+        "category": "Nature",
+        "description": "A wildlife sanctuary with diverse flora and fauna.",
+        "latitude": 23.6558,
+        "longitude": 91.3236
+    },
+    {
+        "name": "Ujjayanta Palace",
+        "state": "Tripura",
+        "district": "West Tripura",
+        "category": "Historical",
+        "description": "A historic royal palace in Agartala.",
+        "latitude": 23.83685,
+        "longitude": 91.28270
+    }
+]
